@@ -1,1 +1,4 @@
-Welcome to the Searchit wiki!
+# All Release Notes: #
+***
+
+**Version 1.0-rc.0**
