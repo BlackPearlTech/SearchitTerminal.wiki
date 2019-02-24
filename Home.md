@@ -48,30 +48,6 @@ googleit pizza
 In near future Searchit will provide more **search options for individual sites** for better and more accurate search customization and also support for more and more websites.
 Now you know why you need Searchit
 
-### How To Install Searchit?
-
-There are 4 small steps to follow:
-1. Download Searchit From Github
-1. Go To Your Downloaded Directory
-1. Open Terminal And Type
-```Bash
-./Searchit_Installer.sh
-```
-1. Then Just Simply Follow The Process
-
-`Note: For installation process you need to provide Searchit root permission.
-`
-
-### Report And Feedback
-
-For report any issue visit Searchit's [github repository](https://github.com/xCommunicado/Searchit). Please read [Contributing Guide Line](https://github.com/xCommunicado/Searchit/blob/maintain/CONTRIBUTING.md) , It will guide you to submit a report or issue properly.
-
-
-### Contact
-
-For personal and business purpose you can contact me directly.
-
-[Twitter](https://twitter.com/xCommunicado) - [Github](https://github.com/xCommunicado) - Email: xCommunicado@protonmail.com
 
 ## Thank You !!
 
