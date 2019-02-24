@@ -1,8 +1,6 @@
 # All Release Notes: 
 ***
-**Version 1.0.0**
-
-Searchit Release Note (v1.0.0)
+## Version 1.0.0
 
 Version 1.0.0 Brings You:
 
@@ -48,8 +46,8 @@ Last But Not Least
 * Default Configuration Support
 * Automatic Update Support
 * 2 Shortcut Commands For Super Lazy People
-* duckit    - For DuckDuckGo Search
-* googleit  - For Google Search
+ * duckit    - For DuckDuckGo Search
+ * googleit  - For Google Search
 
 Hope You Like This Features,
 And Stay With Me For Future Updates.
