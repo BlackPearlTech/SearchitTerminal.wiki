@@ -13,8 +13,7 @@ Support For 9 Browsers
 Support For 9 Search Engines
     Google, DuckDuckGo, Yahoo, Bing, Yandex, Baidu, Startpage, SearX, Shodan
 
-Alongside Support For 15 More Social Network & Other Sites
-    Facebook, Twitter, Reddit, LinkedIn, Youtube, Google +, Pinterest, Tumblr, Quora, Wikipedia, Amazon, Ebay, Github, Gitlab
+Alongside Support For 15 More Social Network & Other Sites: Facebook, Twitter, Reddit, LinkedIn, Youtube, Google +, Pinterest, Tumblr, Quora, Wikipedia, Amazon, Ebay, Github, Gitlab
 
 Last But Not Least
     * Default Configuration Support
