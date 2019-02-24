@@ -5,7 +5,7 @@
 
 Searchit Release Note (v1.0.0)
 
-Version 1.0-rc.1 Brings You:
+Version 1.0.0 Brings You:
 
 Support For 9 Browsers
     * Firefox
