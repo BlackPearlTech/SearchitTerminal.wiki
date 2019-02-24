@@ -53,4 +53,4 @@ Last But Not Least
 
 Hope You Like This Features,
 And Stay With Me For Future Updates.
-                        - Mushphyque Tanveer ( Author)
+- Mushphyque Tanveer ( Author)
