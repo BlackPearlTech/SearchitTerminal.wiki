@@ -45,11 +45,11 @@ Alongside Support For 15 More Social Network & Other Sites:
 * Gitlab
 
 Last But Not Least
-    * Default Configuration Support
-    * Automatic Update Support
-    * 2 Shortcut Commands For Super Lazy People
-        * duckit    - For DuckDuckGo Search
-        * googleit  - For Google Search
+* Default Configuration Support
+* Automatic Update Support
+* 2 Shortcut Commands For Super Lazy People
+* duckit    - For DuckDuckGo Search
+* googleit  - For Google Search
 
 Hope You Like This Features,
 And Stay With Me For Future Updates.
