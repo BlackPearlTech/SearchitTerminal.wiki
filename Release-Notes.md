@@ -55,6 +55,3 @@ Last But Not Least
 Hope You Like This Features,
 And Stay With Me For Future Updates.
                         - Mushphyque Tanveer ( Author)
-
-You Can See Previous Release Notes Here :
-https://github.com/xCommunicado/Searchit/wiki/Release-Notes
