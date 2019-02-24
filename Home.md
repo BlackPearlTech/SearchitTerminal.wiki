@@ -7,7 +7,7 @@ Terminal Based Search Customizer
 Searchit is a software what allows you to make customized internet searches from your terminal.Currently Searchit provides support for 9 browsers and 24 websites.
 
 ### Why We Need Searchit?
-![Searchit](https://i.ibb.co/CwYVshJ/gifout.gif"Searchit")
+![Searchit](https://i.ibb.co/CwYVshJ/gifout.gif)
 
 If you are a linux user, you might find yourself working in terminal quit a lot (and its very good). Now imagine how many times you had to search something and you had to leave your terminal, open your browser, go to a specific site, search whatever you wanted to search. But with Searchit you don't even have to leave your terminal for a quick internet search. Just type a command and Searchit will automatically open your browser, go to the specific site and search it for you.
 Some Examples:
