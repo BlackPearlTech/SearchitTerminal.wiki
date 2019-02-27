@@ -1,5 +1,14 @@
 # All Release Notes: 
 ***
+
+## Version 1.1.0
+
+Version 1.1.0 Brings You:
+
+New Features:
+* Plain Text README
+* Build In README Option
+
 ## Version 1.0.0
 
 Version 1.0.0 Brings You:
