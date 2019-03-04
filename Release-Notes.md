@@ -1,6 +1,6 @@
 # All Release Notes: 
 ***
-##V Version 1.1.1
+## Version 1.1.1
 
 Version 1.1.1 Brings You:
 
