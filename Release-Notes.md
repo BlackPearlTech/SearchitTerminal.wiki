@@ -1,5 +1,12 @@
 # All Release Notes: 
 ***
+##V Version 1.1.1
+
+Version 1.1.1 Brings You:
+
+Data Update:
+
+* Updated Author Information
 
 ## Version 1.1.0
 
