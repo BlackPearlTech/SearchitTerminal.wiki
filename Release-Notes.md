@@ -1,5 +1,15 @@
 # All Release Notes: 
 ***
+
+## Version 1.1.2
+
+Version 1.1.2 Brings You:
+
+Data Update:
+
+* Updated Author Links
+* Corrected Syntax Mistakes
+
 ## Version 1.1.1
 
 Version 1.1.1 Brings You:
