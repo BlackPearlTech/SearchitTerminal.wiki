@@ -22,7 +22,7 @@
 * SearX
 * Shodan
 
-### Supported Websites (15) : 
+### Supported Websites (14) : 
 * Facebook
 * Twitter
 * Reddit
