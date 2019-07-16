@@ -48,6 +48,8 @@ Note: Hence Google+ Is no Longer Available. I Removed Google+ Support From Searc
 
 ## Version 1.1.3
 
+Version 1.1.3 Brings You
+
 Minor Data Update
 
 ## Version 1.1.2
