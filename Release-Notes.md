@@ -32,10 +32,14 @@ Version 2.0.0 Brings You
    * Stack Overflow    ( Filters Available )
 
 Now you can use search filters for this sites from you terminal.
-" Example:~$ searchit -google -image dog"
+```Bash
+:~$ searchit -google -image dog
+```
 Searchit Will Automatically Search In Google For Images Of Dogs"
 Ues "-h" "-?" or "-help" to see available search filters for that site
-" Example: ~$ searchit -gooogle -help"
+```Bash
+:~$ searchit -gooogle -help
+```
 This will show available search filters for google search.
 A lot is waiting for you. Enjoy.
 
