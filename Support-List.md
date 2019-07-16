@@ -12,31 +12,30 @@
 * Lynx (Text Based)
 
 ### Supported Search Engines (09) : 
-* Google
-* DuckDuckGo
-* Yahoo
-* Bing
-* Yandex
-* Baidu
-* Startpage
-* SearX
-* Shodan
+* Google          ( Filters Available )
+* DuckDuckGo      ( Filters Available )
+* Yahoo           ( Filters Available )
+* Bing            ( Filters Available )
+* Yandex          ( Filters Available )
+* Baidu           ( Filters Available )
+* Startpage       ( Filters Available )
+* SearX           ( Filters Available )
+* Shodan          ( Filters Available )
 
 ### Supported Websites (14) : 
-* Facebook
-* Twitter
-* Reddit
-* LinkedIn
-* Youtube
-* Google +
-* Pinterest
-* Tumblr
-* Quora
-* Wikipedia
-* Amazon
-* Ebay
-* Github
-* Gitlab
-* Stack Overflow
+* Facebook        ( Filters Available )
+* Twitter         ( Filters Available )
+* Reddit          ( Filters Available )
+* LinkedIn        ( Filters Available )
+* Youtube         ( Filters Available )
+* Pinterest       ( Filters Available )
+* Tumblr          ( Basic Search )
+* Quora           ( Filters Available )
+* Wikipedia       ( Basic Search )
+* Amazon          ( Filters Available )
+* Ebay            ( Filters Available )
+* Github          ( Filters Available )
+* Gitlab          ( Filters Available )
+* Stack Overflow  ( Filters Available )
 
-**`Updated : 20:16 16-07-2019 ( v2.0b-0 )`**
+**`Updated : 01:32 17-07-2019 ( v2.0.0 )`**
