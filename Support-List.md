@@ -37,5 +37,6 @@
 * Ebay
 * Github
 * Gitlab
+* Stack Overflow
 
-**`Updated : 13:55 06-07-2019 ( v1.1.3 )`**
+**`Updated : 20:16 16-07-2019 ( v2.0b-0 )`**
