@@ -35,7 +35,8 @@ Now you can use search filters for this sites from you terminal.
 ```Bash
 :~$ searchit -google -image dog
 ```
-Searchit Will Automatically Search In Google For Images Of Dogs"
+Searchit Will Automatically Search In Google For Images Of Dogs" .
+
 Ues "-h" "-?" or "-help" to see available search filters for that site
 ```Bash
 :~$ searchit -gooogle -help
