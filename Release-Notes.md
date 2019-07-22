@@ -3,28 +3,33 @@
 
 ## Version 2.0.5
 
+Verion 2.0.5 Brings You:
+
 * Release Note Update
 
 ## Version 2.0.4
 
-Version 2.0.4 Bring You:
+Version 2.0.4 Brings You:
 
 * Data Update
 
 ## Version 2.0.3
 
-Version 2.0.3 Bring You:
+Version 2.0.3 Brings You:
+
 * Update Functionality Issue Fixed
 * Data Update
 
 ## Version 2.0.2
 
-Version 2.0.2 Brings You
+Version 2.0.2 Brings You:
+
 * Update Functionality Issue Fixed
 
 ## Version 2.0.1
 
 Version 2.0.1 Brings You:
+
 * Mandatory License Update
 
 ## Version 2.0.0
