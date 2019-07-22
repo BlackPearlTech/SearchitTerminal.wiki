@@ -1,6 +1,27 @@
 # All Release Notes: 
 ***
 
+## Version 2.0.4
+
+Version 2.0.4 Bring You:
+
+* Data Update
+
+## Version 2.0.3
+
+Version 2.0.3 Bring You:
+* Update Functionality Issue Fixed
+* Data Update
+
+## Version 2.0.2
+
+Version 2.0.2 Brings You
+* Update Functionality Issue Fixed
+
+## Version 2.0.1
+
+Version 2.0.1 Brings You:
+* Mandatory License Update
 
 ## Version 2.0.0
 
