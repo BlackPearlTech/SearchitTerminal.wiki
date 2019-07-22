@@ -1,9 +1,17 @@
 # All Release Notes: 
 ***
 
+## Version 2.1.5
+
+Version 2.1.5 Brings You:
+
+* Improved Update Functionality.
+  Now Update Function Handles Internet Connection Lost
+  During Update.
+
 ## Version 2.0.5
 
-Verion 2.0.5 Brings You:
+Version 2.0.5 Brings You:
 
 * Release Note Update
 
