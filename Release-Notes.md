@@ -1,6 +1,12 @@
 # All Release Notes: 
 ***
 
+## Version 2.2.5
+
+Version 2.2.5 Brings You:
+
+* Module Design - Modular Design For Better Development Flexibility.
+
 ## Version 2.1.5
 
 Version 2.1.5 Brings You:
