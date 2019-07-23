@@ -38,4 +38,4 @@
 * Gitlab          ( Filters Available )
 * Stack Overflow  ( Filters Available )
 
-**`Updated : 01:32 17-07-2019 ( v2.0.0 )`**
+**`Updated : 12:29 23-07-2019 ( v2.2.5 )`**
