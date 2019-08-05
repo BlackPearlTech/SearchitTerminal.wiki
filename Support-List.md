@@ -11,7 +11,7 @@
 * W3m (Text Based) 
 * Lynx (Text Based)
 
-### Supported Search Engines (09) : 
+### Supported Search Engines (10) : 
 * Google          ( Filters Available )
 * DuckDuckGo      ( Filters Available )
 * Yahoo           ( Filters Available )
@@ -21,6 +21,7 @@
 * Startpage       ( Filters Available )
 * SearX           ( Filters Available )
 * Shodan          ( Filters Available )
+* Qwant           ( Filters Available )
 
 ### Supported Websites (14) : 
 * Facebook        ( Filters Available )
