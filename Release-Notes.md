@@ -1,6 +1,18 @@
 # All Release Notes: 
 ***
 
+## Version 2.3.0 Brings You:
+
+* Qwant Search Support
+
+## Version 2.2.7 Brings You
+
+* Update Function Bug Fixed
+* Default Search Bug Fixed
+* googleit Bug Fixed
+* duckit Bug Fix
+
+
 ## Version 2.2.5
 
 Version 2.2.5 Brings You:
