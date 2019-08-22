@@ -8,6 +8,16 @@ Searchit's version system work like this
 # All Release Notes: 
 ***
 
+## Version 2.3.2 Brings You:
+
+* Rolling Release Informations
+
+
+## Version 2.3.1 Brings You:
+
+* Searchit Twitter Page Link
+* Searchit Linkedin Page Link
+
 ## Version 2.3.0 Brings You:
 
 * Qwant Search Support
