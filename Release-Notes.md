@@ -8,6 +8,10 @@ Searchit's version system work like this
 
 # All Release Notes: 
 ***
+## Version 2.5.0 Brings You
+
+* Update Issue Fixed
+
 ## Version 2.4.0 Brings You:
 
 * Qwant Junior Search Support
