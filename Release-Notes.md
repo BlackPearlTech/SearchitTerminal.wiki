@@ -8,6 +8,16 @@ Searchit's version system work like this
 
 # All Release Notes: 
 ***
+
+## Version 2.6.0 Brings You
+
+* DuckDuckgo Issue Fixed
+* Google Issue Fixed
+* Yahoo Issue Fixed
+* Bing Issue Fixed
+* Yandex Issue Fixed
+
+
 ## Version 2.5.0 Brings You
 
 * Update Issue Fixed
