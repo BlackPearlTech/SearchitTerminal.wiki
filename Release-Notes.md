@@ -9,6 +9,18 @@ Searchit's version system work like this
 # All Release Notes: 
 ***
 
+## Version 2.7.0 Brings You
+
+Totally Fixed 15 Bugs And Left Some To Solve Later
+
+* Bing Issue Fixed
+* Yandex Issue Fixed
+* Baidu Issue Fixed
+* StartPage Issue Fixed
+* SearX Issue Fixed
+* Qwant Issue Fixed
+* Qwant Junior Issue Fixed
+
 ## Version 2.6.0 Brings You
 
 * DuckDuckgo Issue Fixed
