@@ -8,6 +8,23 @@ Searchit's version system work like this
 
 # All Release Notes: 
 ***
+## Version 2.8.0 Brings You
+
+Totally Fixed 15 Bugs And Left Some To Solve Later
+
+* Ebay Issue Fixed
+* Pinterest Issue Fixed
+* Amazon Issue Fixed
+* Github Issue Fixed
+* Gitlab Issue Fixed
+* Duckit Issue Fixed
+* Googleit Issue Fixed
+* StackOverFlow Issue Fixed
+* Quora Issue Fixed
+* Youtube Issue Fixed
+* Linkedin Issue Fixed
+* Reddit Issue Fixed
+
 
 ## Version 2.7.0 Brings You
 
