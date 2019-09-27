@@ -1,1 +1,1 @@
-- xCommunicado
+- xSomoy
