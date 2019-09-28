@@ -8,6 +8,14 @@ Searchit's version system work like this
 
 # All Release Notes: 
 ***
+
+
+## Version 2.8.1 Brings You
+
+Hurrah!! All The Bugs Are Fixed.
+Searchit's All Functions Are Working Properly.
+
+
 ## Version 2.8.0 Brings You
 
 Totally Fixed 15 Bugs And Left Some To Solve Later
